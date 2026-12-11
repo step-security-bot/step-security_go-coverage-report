@@ -1,0 +1,6 @@
+dist/
+.github/outputs/
+.claude/settings.local.json
+.envrc
+.idea
+.vscode
